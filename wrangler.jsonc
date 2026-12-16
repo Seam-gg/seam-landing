@@ -1,0 +1,14 @@
+// Statisk Worker: ingen serverkode, bare filene i public/.
+// seam.gg (apex) er en Custom Domain. www.seam.gg sendes til apex av en Redirect Rule i sonen, ikke herfra.
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "seam-landing",
+  "compatibility_date": "2026-12-01",
+  // Av: ett offentlig vertsnavn å holde styr på.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "seam.gg", "custom_domain": true }],
+  "assets": {
+    "directory": "./public"
+  }
+}
